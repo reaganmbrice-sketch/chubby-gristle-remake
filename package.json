@@ -1,0 +1,22 @@
+{
+  "name": "chubby-gristle-remake",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mobile-first HD 2D British-comic remake of Chubby Gristle (1988, Amiga) with live Google Doc / Gemini art sync.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "test": "vitest run",
+    "extract-rom": "python3 tools/rom_extractor.py && python3 tools/validate_rom_data.py",
+    "ingest-art": "python3 tools/ingest_assets.py",
+    "sync-art:init": "python3 tools/sync_art_doc.py --init",
+    "sync-art:pull": "python3 tools/sync_art_doc.py --pull"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6",
+    "vitest": "^2.1.8"
+  }
+}

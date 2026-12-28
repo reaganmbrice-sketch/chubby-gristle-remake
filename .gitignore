@@ -1,0 +1,9 @@
+node_modules/
+dist/
+assets_incoming/
+docs/google_sync_state.json
+*.adf
+*.zip
+.DS_Store
+__pycache__/
+*.pyc

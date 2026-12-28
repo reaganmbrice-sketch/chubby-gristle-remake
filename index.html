@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#1f3a2c" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta
+      name="description"
+      content="Mobile-first HD 2D British-comic remake of Chubby Gristle (1988 Amiga) with touch controls and Gemini art sync."
+    />
+    <title>Chubby Gristle — HD Mobile Remake</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bungee&family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main id="app-shell" class="app-shell">
+      <!-- Top Brass & Enamel Weighing-Scale HUD -->
+      <header id="hud-bar" class="hud-bar" aria-label="Game status">
+        <div class="hud-left">
+          <div class="hud-brand">
+            <span class="hud-room-badge" id="hud-room-num">01/20</span>
+            <h1 class="hud-room-title" id="hud-room-title">You can't park here!</h1>
+          </div>
+          <div class="hud-meta-row">
+            <span class="hud-pill" id="hud-score">SCORE 00000</span>
+            <span class="hud-pill hud-lives" id="hud-lives" aria-label="Lives">♥♥♥</span>
+            <span class="hud-pill hud-mode-tag" id="hud-mode-tag">MODERN</span>
+          </div>
+        </div>
+
+        <div class="hud-center" aria-label="Chubby's Weight Scale">
+          <div class="scale-gauge">
+            <div class="scale-dial">
+              <div class="scale-fill" id="scale-fill"></div>
+              <div class="scale-needle" id="scale-needle"></div>
+            </div>
+            <div class="scale-readout">
+              <span class="scale-value" id="hud-weight">280 lbs</span>
+              <span class="scale-goal">/ 1 TON (2240)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hud-right">
+          <div class="hud-inventory" id="hud-inventory" aria-label="Carried items"></div>
+          <button type="button" id="btn-map" class="hud-icon-btn" title="20-Room Map" aria-label="Open Room Map">
+            MAP
+          </button>
+          <button
+            type="button"
+            id="btn-fullscreen"
+            class="hud-icon-btn"
+            title="Toggle Full Screen (F)"
+            aria-label="Toggle Full Screen"
+          >
+            ⛶
+          </button>
+          <button type="button" id="btn-settings" class="hud-icon-btn" title="Settings & Art Sync" aria-label="Open Settings">
+            ⚙
+          </button>
+        </div>
+      </header>
+
+      <!-- Main 16:10 Playfield Stage -->
+      <section id="stage-wrap" class="stage-wrap" aria-label="Game playfield">
+        <div class="cabinet-bezel">
+          <canvas id="game-canvas" width="1024" height="640"></canvas>
+
+          <!-- Overlay: Title / Victory / Health Farm Game Over -->
+          <div id="screen-overlay" class="screen-overlay" role="dialog" aria-modal="true">
+            <div class="overlay-card" id="overlay-card">
+              <img id="overlay-banner" class="overlay-banner hidden" alt="Chubby Gristle HD Title Art" />
+              <p class="overlay-kicker">1988 AMIGA CLASSIC • HD MOBILE REMAKE</p>
+              <h2 class="overlay-title" id="overlay-title">CHUBBY GRISTLE</h2>
+              <p class="overlay-subtitle" id="overlay-subtitle">
+                Munch your way across all 20 British high-street screens from your Amiga ROM and hit
+                <strong>1 TON (2,240 lbs)</strong> to earn Mrs. Fatima Gristle's Steak &amp; Kidney Pie!
+              </p>
+
+              <div class="overlay-mode-row">
+                <button type="button" id="btn-mode-modern" class="mode-chip active">
+                  Modern Physics
+                  <span>Coyote time &amp; forgiving jumps</span>
+                </button>
+                <button type="button" id="btn-mode-classic" class="mode-chip">
+                  1988 Classic
+                  <span>Strict Amiga jumps &amp; fall damage</span>
+                </button>
+              </div>
+
+              <label class="trainer-toggle">
+                <input type="checkbox" id="chk-trainer-title" />
+                <span>AMIGA ROM TRAINER: Infinite Lives (Y/N)</span>
+              </label>
+
+              <div class="overlay-actions">
+                <button type="button" id="btn-start-fullscreen" class="primary-cta">⛶ PLAY FULL SCREEN</button>
+                <button type="button" id="btn-start-game" class="secondary-cta">PLAY WINDOWED</button>
+                <button type="button" id="btn-open-art-sync" class="secondary-cta">ART SYNC</button>
+              </div>
+
+              <p class="overlay-hint" id="overlay-controls-hint">
+                Touch: D-Pad / Stick + JUMP &amp; USE &nbsp;•&nbsp; Keyboard: Arrows/WASD, Space, E, F (Fullscreen)
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ergonomic Mobile Touch Control Deck -->
+      <footer id="touch-deck" class="touch-deck" aria-label="Mobile touch controls">
+        <div class="touch-left" id="touch-left">
+          <!-- Tactile 4-way D-Pad (default) -->
+          <div id="dpad-pad" class="dpad-pad" role="group" aria-label="Directional pad">
+            <button type="button" id="touch-up" class="dpad-btn dpad-up" data-dir="up" aria-label="Climb Up">▲</button>
+            <button type="button" id="touch-left-btn" class="dpad-btn dpad-left" data-dir="left" aria-label="Move Left">◀</button>
+            <div class="dpad-center" aria-hidden="true"></div>
+            <button type="button" id="touch-right-btn" class="dpad-btn dpad-right" data-dir="right" aria-label="Move Right">▶</button>
+            <button type="button" id="touch-down" class="dpad-btn dpad-down" data-dir="down" aria-label="Climb Down">▼</button>
+          </div>
+
+          <!-- Optional Floating Analog Thumbstick -->
+          <div id="thumbstick-zone" class="thumbstick-zone hidden" aria-label="Virtual thumbstick">
+            <div class="thumbstick-base">
+              <div class="thumbstick-knob" id="thumbstick-knob"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="touch-center-strip">
+          <span class="deck-room-tip" id="deck-room-tip">You can't park 'ere!</span>
+          <div class="deck-quick-btns">
+            <button type="button" id="btn-pause-mini" class="mini-pill">PAUSE</button>
+            <button type="button" id="btn-rom-view-mini" class="mini-pill">1988 VIEW</button>
+          </div>
+        </div>
+
+        <div class="touch-right" id="touch-right">
+          <button type="button" id="touch-use" class="arcade-btn arcade-btn-use" aria-label="Use Item or Eat">
+            <span class="btn-cap">USE</span>
+          </button>
+          <button type="button" id="touch-jump" class="arcade-btn arcade-btn-jump" aria-label="Jump">
+            <span class="btn-cap">JUMP</span>
+          </button>
+        </div>
+      </footer>
+
+      <!-- Settings & Gemini Art Sync Modal -->
+      <aside id="settings-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settings-heading">
+        <div class="modal-panel">
+          <div class="modal-header">
+            <h2 id="settings-heading">Settings &amp; Gemini Art Sync</h2>
+            <button type="button" id="btn-close-settings" class="close-btn" aria-label="Close Settings">✕</button>
+          </div>
+
+          <div class="modal-body">
+            <section class="settings-section">
+              <h3>Gameplay &amp; Physics</h3>
+              <div class="setting-row">
+                <label for="sel-physics-mode">Physics Mode</label>
+                <select id="sel-physics-mode">
+                  <option value="modern">Modern (Coyote time &amp; fair hitboxes)</option>
+                  <option value="classic">Classic 1988 Amiga</option>
+                </select>
+              </div>
+              <div class="setting-row">
+                <label for="chk-trainer">Amiga Trainer (Infinite Lives)</label>
+                <input type="checkbox" id="chk-trainer" />
+              </div>
+            </section>
+
+            <section class="settings-section">
+              <h3>Mobile Controls</h3>
+              <div class="setting-row">
+                <label for="sel-control-style">Movement Control</label>
+                <select id="sel-control-style">
+                  <option value="dpad">Tactile 4-Way D-Pad</option>
+                  <option value="stick">Virtual Thumbstick</option>
+                </select>
+              </div>
+              <div class="setting-row">
+                <label for="sel-touch-visibility">On-Screen Controls</label>
+                <select id="sel-touch-visibility">
+                  <option value="auto">Auto (Always on mobile / Overlay in Fullscreen)</option>
+                  <option value="always">Always Visible</option>
+                  <option value="hidden">Hidden (Keyboard / Gamepad)</option>
+                </select>
+              </div>
+              <div class="setting-row">
+                <label for="chk-left-handed">Left-Handed Layout</label>
+                <input type="checkbox" id="chk-left-handed" />
+              </div>
+              <div class="setting-row">
+                <label for="chk-haptics">Touch Haptic Vibration</label>
+                <input type="checkbox" id="chk-haptics" checked />
+              </div>
+            </section>
+
+            <section class="settings-section">
+              <h3>Audio &amp; Visuals</h3>
+              <div class="setting-row">
+                <label for="sel-audio-mode">Sound Profile</label>
+                <select id="sel-audio-mode">
+                  <option value="amiga">Original 1988 Amiga PCM SFX + Music</option>
+                  <option value="sfx_only">Original Amiga SFX Only (No Music)</option>
+                  <option value="muted">Muted</option>
+                </select>
+              </div>
+              <div class="setting-row">
+                <label for="sel-art-layer">Visual Layer</label>
+                <select id="sel-art-layer">
+                  <option value="hd">HD Cartoon + Synced Gemini Art</option>
+                  <option value="rom1988">Original 1988 Amiga ROM Screens</option>
+                  <option value="collision">HD + Collision Alignment Overlay</option>
+                </select>
+              </div>
+            </section>
+
+            <section class="settings-section art-sync-box">
+              <h3>Gemini &amp; Google Doc Art Pipeline</h3>
+              <p id="art-sync-summary" class="art-sync-summary">Loading art manifest…</p>
+              <div id="art-sync-list" class="art-sync-list"></div>
+              <p class="art-sync-footnote">
+                Run <code>npm run sync-art:init</code> (first time) and <code>npm run sync-art:pull</code>
+                to pull new HD PNGs from Google Drive and update your live Google Doc.
+              </p>
+            </section>
+          </div>
+        </div>
+      </aside>
+
+      <!-- 20-Room World Map Modal -->
+      <aside id="map-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="map-heading">
+        <div class="modal-panel modal-panel-wide">
+          <div class="modal-header">
+            <h2 id="map-heading">20-Screen Amiga World Map</h2>
+            <button type="button" id="btn-close-map" class="close-btn" aria-label="Close World Map">✕</button>
+          </div>
+          <div class="modal-body">
+            <p class="map-intro">
+              Authentic room graph extracted from your 1988 Amiga ROM (<code>$81E3</code>). Tap any visited room (or any room with Trainer on) to warp there for testing.
+            </p>
+            <div id="world-map-grid" class="world-map-grid"></div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

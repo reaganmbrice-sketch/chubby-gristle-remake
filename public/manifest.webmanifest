@@ -1,0 +1,18 @@
+{
+  "name": "Chubby Gristle — HD Remake",
+  "short_name": "Chubby Gristle",
+  "description": "Mobile-first HD 2D British-comic remake of the 1988 Amiga classic Chubby Gristle.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1a2820",
+  "theme_color": "#1f3a2c",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

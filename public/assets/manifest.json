@@ -1,0 +1,590 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-28T18:25:29.822098+00:00",
+  "totalAssets": 32,
+  "syncedAssets": 32,
+  "fallbackAssets": 0,
+  "googleDoc": {
+    "docId": "1yX27EtG_frjQYLkmKvmJTXpj82Agz8QccDNBX6mIq3Q",
+    "docUrl": "https://docs.google.com/document/d/1yX27EtG_frjQYLkmKvmJTXpj82Agz8QccDNBX6mIq3Q/edit",
+    "driveFolderId": "1I2SxgB7pFRs1gMKZSt32_PNhyKGl0MH-"
+  },
+  "assets": {
+    "chubby_tier1": {
+      "id": "chubby_tier1",
+      "category": "character",
+      "status": "SYNCED",
+      "url": "/assets/gemini/chubby_tier1.png",
+      "width": 512,
+      "height": 512,
+      "grid": [
+        4,
+        4
+      ],
+      "fps": 10,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "updatedAt": "2026-12-28T18:25:05.528666+00:00"
+    },
+    "chubby_tier2": {
+      "id": "chubby_tier2",
+      "category": "character",
+      "status": "SYNCED",
+      "url": "/assets/gemini/chubby_tier2.png",
+      "width": 512,
+      "height": 512,
+      "grid": [
+        4,
+        4
+      ],
+      "fps": 9,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "updatedAt": "2026-12-28T18:25:06.655458+00:00"
+    },
+    "chubby_tier3": {
+      "id": "chubby_tier3",
+      "category": "character",
+      "status": "SYNCED",
+      "url": "/assets/gemini/chubby_tier3.png",
+      "width": 512,
+      "height": 512,
+      "grid": [
+        4,
+        4
+      ],
+      "fps": 8,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "updatedAt": "2026-12-28T18:25:07.792662+00:00"
+    },
+    "enemy_traffic_warden": {
+      "id": "enemy_traffic_warden",
+      "category": "enemy",
+      "status": "SYNCED",
+      "url": "/assets/gemini/enemy_traffic_warden.png",
+      "width": 512,
+      "height": 256,
+      "grid": [
+        4,
+        2
+      ],
+      "fps": 8,
+      "sourceSize": [
+        725,
+        363
+      ],
+      "updatedAt": "2026-12-28T18:25:08.116162+00:00"
+    },
+    "enemy_housewife": {
+      "id": "enemy_housewife",
+      "category": "enemy",
+      "status": "SYNCED",
+      "url": "/assets/gemini/enemy_housewife.png",
+      "width": 512,
+      "height": 256,
+      "grid": [
+        4,
+        2
+      ],
+      "fps": 9,
+      "sourceSize": [
+        1408,
+        704
+      ],
+      "updatedAt": "2026-12-28T18:25:09.097387+00:00"
+    },
+    "enemy_bmx_kid": {
+      "id": "enemy_bmx_kid",
+      "category": "enemy",
+      "status": "SYNCED",
+      "url": "/assets/gemini/enemy_bmx_kid.png",
+      "width": 512,
+      "height": 256,
+      "grid": [
+        4,
+        2
+      ],
+      "fps": 10,
+      "sourceSize": [
+        725,
+        363
+      ],
+      "updatedAt": "2026-12-28T18:25:09.463908+00:00"
+    },
+    "enemy_trolley": {
+      "id": "enemy_trolley",
+      "category": "enemy",
+      "status": "SYNCED",
+      "url": "/assets/gemini/enemy_trolley.png",
+      "width": 512,
+      "height": 256,
+      "grid": [
+        4,
+        2
+      ],
+      "fps": 10,
+      "sourceSize": [
+        1408,
+        704
+      ],
+      "updatedAt": "2026-12-28T18:25:10.521746+00:00"
+    },
+    "enemy_waiter": {
+      "id": "enemy_waiter",
+      "category": "enemy",
+      "status": "SYNCED",
+      "url": "/assets/gemini/enemy_waiter.png",
+      "width": 512,
+      "height": 256,
+      "grid": [
+        4,
+        2
+      ],
+      "fps": 8,
+      "sourceSize": [
+        725,
+        363
+      ],
+      "updatedAt": "2026-12-28T18:25:10.876237+00:00"
+    },
+    "enemy_crusher": {
+      "id": "enemy_crusher",
+      "category": "enemy",
+      "status": "SYNCED",
+      "url": "/assets/gemini/enemy_crusher.png",
+      "width": 512,
+      "height": 256,
+      "grid": [
+        4,
+        2
+      ],
+      "fps": 8,
+      "sourceSize": [
+        1408,
+        704
+      ],
+      "updatedAt": "2026-12-28T18:25:12.005084+00:00"
+    },
+    "enemy_sewer_rat": {
+      "id": "enemy_sewer_rat",
+      "category": "enemy",
+      "status": "SYNCED",
+      "url": "/assets/gemini/enemy_sewer_rat.png",
+      "width": 512,
+      "height": 256,
+      "grid": [
+        4,
+        2
+      ],
+      "fps": 10,
+      "sourceSize": [
+        725,
+        363
+      ],
+      "updatedAt": "2026-12-28T18:25:12.307349+00:00"
+    },
+    "food_atlas": {
+      "id": "food_atlas",
+      "category": "items",
+      "status": "SYNCED",
+      "url": "/assets/gemini/food_atlas.png",
+      "width": 512,
+      "height": 512,
+      "grid": [
+        4,
+        2
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "updatedAt": "2026-12-28T18:25:13.444399+00:00"
+    },
+    "title_banner": {
+      "id": "title_banner",
+      "category": "ui",
+      "status": "SYNCED",
+      "url": "/assets/gemini/title_banner.png",
+      "width": 1024,
+      "height": 512,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        512
+      ],
+      "updatedAt": "2026-12-28T18:25:13.967830+00:00"
+    },
+    "room_00": {
+      "id": "room_00",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_00.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:14.646557+00:00"
+    },
+    "room_01": {
+      "id": "room_01",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_01.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:15.275817+00:00"
+    },
+    "room_02": {
+      "id": "room_02",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_02.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:16.167603+00:00"
+    },
+    "room_03": {
+      "id": "room_03",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_03.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:16.905575+00:00"
+    },
+    "room_04": {
+      "id": "room_04",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_04.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:17.781771+00:00"
+    },
+    "room_05": {
+      "id": "room_05",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_05.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:18.443524+00:00"
+    },
+    "room_06": {
+      "id": "room_06",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_06.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:19.067802+00:00"
+    },
+    "room_07": {
+      "id": "room_07",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_07.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:19.869738+00:00"
+    },
+    "room_08": {
+      "id": "room_08",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_08.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:20.684120+00:00"
+    },
+    "room_09": {
+      "id": "room_09",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_09.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:21.367349+00:00"
+    },
+    "room_10": {
+      "id": "room_10",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_10.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:22.374419+00:00"
+    },
+    "room_11": {
+      "id": "room_11",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_11.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:23.153022+00:00"
+    },
+    "room_12": {
+      "id": "room_12",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_12.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:23.883024+00:00"
+    },
+    "room_13": {
+      "id": "room_13",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_13.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:24.854077+00:00"
+    },
+    "room_14": {
+      "id": "room_14",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_14.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:25.741848+00:00"
+    },
+    "room_15": {
+      "id": "room_15",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_15.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:26.678903+00:00"
+    },
+    "room_16": {
+      "id": "room_16",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_16.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:27.635881+00:00"
+    },
+    "room_17": {
+      "id": "room_17",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_17.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:28.342555+00:00"
+    },
+    "room_18": {
+      "id": "room_18",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_18.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:29.193429+00:00"
+    },
+    "room_19": {
+      "id": "room_19",
+      "category": "backdrop",
+      "status": "SYNCED",
+      "url": "/assets/gemini/room_19.png",
+      "width": 1024,
+      "height": 640,
+      "grid": [
+        1,
+        1
+      ],
+      "fps": 1,
+      "sourceSize": [
+        1024,
+        640
+      ],
+      "updatedAt": "2026-12-28T18:25:29.822054+00:00"
+    }
+  }
+}
